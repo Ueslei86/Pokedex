@@ -1,0 +1,97 @@
+:root {
+  --primary: #ef5350;
+  --bg: #2c3e50;
+  --card-bg: #ffffff;
+}
+
+body {
+  background-color: var(--bg);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+.search-box {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  flex-grow: 1;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: var(--primary);
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #d32f2f;
+}
+
+.pokemon-card {
+  background-color: var(--card-bg);
+  color: #333;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.images img {
+  width: 120px;
+}
+
+.name {
+  color: var(--primary);
+  margin: 10px 0;
+  letter-spacing: 2px;
+}
+
+.info-section {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.info-section h3 {
+  font-size: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.tags {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: white;
+}
+
+.type { background-color: #5c6bc0; }
+.ability { background-color: #66bb6a; }
+
+.error {
+  color: #ff8a80;
+  font-weight: bold;
+}
